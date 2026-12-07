@@ -8,3 +8,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 .pytest_cache/
+
+# Datos generados (pueden contener texto real de los chats): cada uno los regenera localmente
+data/processed/*.csv
