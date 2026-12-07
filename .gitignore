@@ -11,3 +11,6 @@ __pycache__/
 
 # Datos generados (pueden contener texto real de los chats): cada uno los regenera localmente
 data/processed/*.csv
+
+# Muestras con texto de mensajes: van en el ZIP de la entrega, no en el repositorio
+evidencias/**/muestra_*

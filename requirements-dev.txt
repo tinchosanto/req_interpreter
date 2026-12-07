@@ -1,2 +1,9 @@
-# Dependencias de desarrollo (tests). Las del servicio irán en requirements.txt
+# Dependencias de desarrollo (tests y notebooks). Las del servicio irán en requirements.txt
 pytest==9.2.0
+pandas==3.1.2
+numpy==2.4.6
+matplotlib==3.11.2
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.17.2
+nbformat==5.11.1
