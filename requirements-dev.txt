@@ -1,0 +1,2 @@
+# Dependencias de desarrollo (tests). Las del servicio irán en requirements.txt
+pytest==9.2.0
